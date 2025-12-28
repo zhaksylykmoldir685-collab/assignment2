@@ -39,27 +39,4 @@ public class Employee extends Human implements IStudy, IWork {
     }
 
 
-
-
-
-
-    public String getPosition(){
-        return position;
-    }
-    public float getSalary(){
-        return salary;
-    }
-
-
-    public void setPosition(String position) {
-        this.position = position;
-    }
-    public void setSalary(float salary) {
-        this.salary = salary;
-    }
-
-    @Override
-    public String whoIam(){
-        return "I am an employee";
-    }
 }

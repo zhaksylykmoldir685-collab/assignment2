@@ -21,38 +21,5 @@ public abstract class Human {
     }
 
 
-
-
-
-
-
-
-    public int getAge() {
-        return age;
-    }
-    public String getName(){
-        return name;
-    }
-    public boolean isAlive(){
-        return isAlive;
-    }
-
-    public void setAge(int age) {
-        this.age = age;
-    }
-    public void setName(String name) {
-        this.name = name;
-    }
-    public void setAlive(boolean alive) {
-        isAlive = alive;
-    }
-
-    public String whoIam(){
-        return "I am a human";
-    }
-
-    public String amIpretty(){
-        return "Yes, you are pretty!";
-    }
 }
 

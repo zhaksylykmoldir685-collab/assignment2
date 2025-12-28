@@ -36,25 +36,4 @@ public class Student extends Human implements IStudy{
     }
 
 
-
-
-    public String getMajor(){
-        return major;
-    }
-    public float getGpa(){
-        return gpa;
-    }
-
-
-    public void setMajor(String major) {
-        this.major = major;
-    }
-    public void setGpa(float gpa) {
-        this.gpa = gpa;
-    }
-
-    @Override
-    public String whoIam(){
-        return "I am a student";
-    }
 }
